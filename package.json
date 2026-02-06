@@ -1,0 +1,31 @@
+{
+  "name": "observatory",
+  "version": "1.0.0",
+  "description": "This repository is a **polished, production-first template** for building modern products. It prioritizes **high-quality UX, long-term maintainability, and shipping confidence** over MVP shortcuts. It is designed for web apps (optimized for Vercel), but also supports **CLI tools, desktop (macOS), and mobile (iOS)** with a consistent engineering approach.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:44148/git/tfpickard/observatory"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "@types/react": "^19.2.13",
+    "autoprefixer": "^10.4.24",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.35",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}
