@@ -4,6 +4,10 @@
   "description": "This repository is a **polished, production-first template** for building modern products. It prioritizes **high-quality UX, long-term maintainability, and shipping confidence** over MVP shortcuts. It is designed for web apps (optimized for Vercel), but also supports **CLI tools, desktop (macOS), and mobile (iOS)** with a consistent engineering approach.",
   "main": "index.js",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

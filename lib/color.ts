@@ -44,4 +44,10 @@ export const PROJECT_COLORS = {
   wikigravity: "#00ff00",
   depgraph: "#ff8800",
   seismic: "#ff3333",
+  barycenter: "#ffcc33",
+  issdecay: "#00ccff",
+  lightning: "#6688ff",
+  cables: "#4488ff",
+  exoplanets: "#bb66ff",
+  redditfield: "#9966dd",
 } as const;
