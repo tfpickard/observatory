@@ -3,6 +3,7 @@
 import { useRef, useCallback, useEffect, useState } from "react";
 import CanvasBase from "@/components/CanvasBase";
 import DataStatus from "@/components/DataStatus";
+import VisualizationNav from "@/components/VisualizationNav";
 import { calculateGravity, verletIntegration, distance } from "@/lib/physics";
 import type { Vec2 } from "@/lib/physics";
 
@@ -336,6 +337,7 @@ export default function WikiGravityPage() {
         onWheel={handleWheel}
         backgroundColor="#0a0a0a"
       />
+      <VisualizationNav />
     </div>
   );
 }

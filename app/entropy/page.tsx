@@ -3,6 +3,7 @@
 import { useRef, useCallback, useEffect, useState } from "react";
 import CanvasBase from "@/components/CanvasBase";
 import DataStatus from "@/components/DataStatus";
+import VisualizationNav from "@/components/VisualizationNav";
 import { shannonEntropy } from "@/lib/entropy";
 import { randomNormal } from "@/lib/physics";
 
@@ -157,6 +158,7 @@ export default function EntropyPage() {
         onInit={initParticles}
         backgroundColor="rgba(10,10,10,1)"
       />
+      <VisualizationNav />
     </div>
   );
 }

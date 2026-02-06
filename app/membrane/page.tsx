@@ -3,6 +3,7 @@
 import { useRef, useCallback, useEffect, useState } from "react";
 import CanvasBase from "@/components/CanvasBase";
 import DataStatus from "@/components/DataStatus";
+import VisualizationNav from "@/components/VisualizationNav";
 
 const GRID = 128;
 const DX = 1;
@@ -198,6 +199,7 @@ export default function MembranePage() {
         error={error}
       />
       <CanvasBase onDraw={draw} backgroundColor="#0a0a14" />
+      <VisualizationNav />
     </div>
   );
 }

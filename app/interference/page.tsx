@@ -3,6 +3,7 @@
 import { useRef, useCallback, useEffect, useState } from "react";
 import CanvasBase from "@/components/CanvasBase";
 import DataStatus from "@/components/DataStatus";
+import VisualizationNav from "@/components/VisualizationNav";
 
 interface Aircraft {
   icao24: string;
@@ -168,6 +169,7 @@ export default function InterferencePage() {
         error={error}
       />
       <CanvasBase onDraw={draw} backgroundColor="#050a15" />
+      <VisualizationNav />
     </div>
   );
 }

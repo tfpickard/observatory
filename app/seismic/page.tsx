@@ -3,6 +3,7 @@
 import { useRef, useCallback, useEffect, useState } from "react";
 import CanvasBase from "@/components/CanvasBase";
 import DataStatus from "@/components/DataStatus";
+import VisualizationNav from "@/components/VisualizationNav";
 
 interface Earthquake {
   lat: number;
@@ -264,6 +265,7 @@ export default function SeismicPage() {
         error={error}
       />
       <CanvasBase onDraw={draw} backgroundColor="#0a1020" />
+      <VisualizationNav />
     </div>
   );
 }
